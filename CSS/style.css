@@ -1,0 +1,334 @@
+@import url("https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&display=swap");
+:root {
+  --color-body: #c6f1ee6d;
+  --color-heading: #eef3db;
+  --color-base: #040505;
+  --color-base2: #020202;
+  --color-brand: #ae923c;
+  --color-brand2: #f2bd0d;
+  --sidebar-width: 240px;
+  --font-base: "Bai Jamjuree";
+}
+body {
+  background-color: var(--color-base2);
+  color: var(--color-body);
+  font-family: var(--font-base), sans-serif;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--color-heading);
+  font-weight: 700;
+}
+a {
+  text-decoration: none;
+  color: var(--color-body);
+  transition: all 0.4s ease;
+}
+a:hover {
+  color: var(--color-brand);
+}
+img {
+  width: 100%;
+}
+.navbar {
+  background-color: var(--color-base);
+}
+.navbar .nav-link {
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #fff;
+}
+.text-brand {
+  color: var(--color-brand);
+}
+/* helper class */
+.full-height {
+  min-height: 100vh;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 80px;
+  padding-bottom: 80px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+}
+.bg-base {
+  background-color: var(--color-base);
+  border-radius: 0.4rem;
+}
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: var(--color-brand);
+}
+.navbar-dark .navbar-nav .nav-link.active {
+  color: var(--color-brand);
+}
+/* navbar */
+
+/* btn */
+.btn {
+  padding: 12px 28px;
+  font-weight: 700;
+}
+.btn-brand {
+  background-color: var(--color-brand);
+  border-color: var(--color-brand);
+  color: var(--color-base);
+}
+.btn-brand:hover,
+.btn-brand:focus {
+  background-color: var(--color-brand2);
+  color: var(--color-base);
+  border-color: var(--color-brand2);
+}
+.link-custom {
+  font-weight: 700;
+  position: relative;
+}
+.link-custom::after {
+  content: "";
+  width: 0%;
+  height: 2px;
+  background-color: var(--color-brand);
+  position: absolute;
+  left: 0;
+  top: 110%;
+  transition: all 0.4s;
+}
+.link-custom:hover::after {
+  width: 100%;
+}
+.shadow-effect {
+  transition: all 0.5s;
+}
+.shadow-effect:hover {
+  box-shadow: -6px 6px 0 0 var(--color-brand);
+}
+.iconbox {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  background-color: var(--color-brand);
+  color: var(--color-base);
+  border-radius: 0.8rem;
+}
+@media (min-width: 992px) {
+  .navbar {
+    min-height: 100vh;
+    width: var(--sidebar-width);
+    background: linear-gradient(rgba(206, 155, 74, 0.8), rgba(73, 74, 61, 0.8)),
+      url("..//Images/Mohamed_abdelaty3-PhotoRoom.jpg");
+
+    background-size: cover;
+    background-position: center;
+  }
+  .d-lg-block {
+    border: 8px solid var(--color-brand);
+  }
+  /* content wrapper */
+  #content-wrapper {
+    padding-left: var(--sidebar-width);
+  }
+}
+.rounded-4 {
+  border-radius: 0.8rem;
+}
+.card-custom .card-custom-image {
+  overflow: hidden;
+}
+.card-custom .card-custom-image img {
+  transition: all 0.4s ease;
+}
+.card-custom:hover .card-custom-image img {
+  transform: scale(1.1);
+}
+#Contact .form-control {
+  background-color: var(--color-base);
+  border-color: var(--color-base);
+  color: var(--color-body);
+}
+#Contact .form-control:focus {
+  border-color: var(--color-brand);
+  box-shadow: none;
+}
+#Contact .form-control::placeholder {
+  color: var(--color-body);
+}
+#Contact input.form-control {
+  height: 44px;
+}
+.social-links a {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-base);
+  border-radius: 100px;
+  font-size: 24px;
+}
+.source {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-evenly;
+  background-color: var(--color-base);
+  border-radius: 100px;
+  font-size: 24px;
+}
+/* ===========================
+   MODAL LAYOUT & SIZE
+   =========================== */
+.modal-dialog.modal-dark {
+    max-width: 800px !important;   /* Prevent zoom-out */
+    width: 90%;
+    margin: 2rem auto;
+}
+
+.dark-content {
+    background-color: #121212;     /* Dark background */
+    border-radius: 1rem;
+    color: #ffffff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+    overflow: hidden;
+}
+
+.dark-header {
+    background-color: #1f1f1f;
+    color: #ffffff;
+    border-bottom: 1px solid #2d2d2d;
+}
+
+.btn-close-white {
+    filter: invert(1);
+}
+
+
+/* ===========================
+   TABS (Master / Bathroom)
+   =========================== */
+.nav-tabs-dark {
+    border-bottom: none;
+}
+
+.nav-tabs-dark .nav-link {
+    background-color: #000;       /* Black default */
+    color: #ddd;                  /* Light text */
+    border: none;
+    border-radius: 8px 8px 0 0;
+    margin-right: 8px;
+    padding: 10px 20px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+/* Hover = Light brown */
+.nav-tabs-dark .nav-link:hover {
+    background-color: #c7a97b;    /* Light brown */
+    color: #fff !important;
+}
+
+/* Active tab = Dark brown */
+.nav-tabs-dark .nav-link.active {
+    background-color: #a67c52;    /* Brown */
+    color: #fff !important;
+    font-weight: 600;
+}
+
+
+/* ===========================
+   CAROUSEL
+   =========================== */
+.carousel-inner {
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.carousel-img {
+    width: 100%;
+    max-height: 55vh;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.carousel-img:hover {
+    transform: scale(1.03);
+}
+
+/* Make carousel arrows white */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(1);
+}
+
+
+/* ===========================
+   RESPONSIVE ADJUSTMENTS
+   =========================== */
+@media (max-width: 768px) {
+    .modal-dialog.modal-dark {
+        max-width: 95% !important;
+        margin: 1rem auto;
+    }
+
+    .carousel-img {
+        max-height: 40vh;
+    }
+
+    .nav-tabs-dark .nav-link {
+        padding: 8px 14px;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .modal-dialog.modal-dark {
+        max-width: 98%;
+        margin: 0.5rem auto;
+    }
+
+    .carousel-img {
+        max-height: 35vh;
+    }
+
+    .dark-header .modal-title {
+        font-size: 1.2rem;
+    }
+
+    .nav-tabs-dark .nav-link {
+        font-size: 0.85rem;
+        padding: 7px 12px;
+    }
+}
+.zoom-container {
+  width: 100%;
+  height: 100vh; /* full screen height */
+  overflow: hidden;
+  position: relative;
+  background-color: #111; /* dark for better look */
+}
+
+.zoom-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* ensures full quality image display */
+  cursor: grab;
+  transition: transform 0.3s ease;
+}
+
+.zoom-img:active {
+  cursor: grabbing;
+}
+
+/* Hide blue carousel outline */
+.carousel:focus {
+  outline: none !important;
+}
+
