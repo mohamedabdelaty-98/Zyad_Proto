@@ -100,6 +100,13 @@ lightboxElement.addEventListener('hidden.bs.modal', () => {
 document.addEventListener('DOMContentLoaded', () => {
     renderProjects();
 
+    // Close Lightbox on background click
+    document.querySelector('#lightboxModal .zoom-container').addEventListener('click', (e) => {
+        if (e.target === e.currentTarget) {
+            lightboxModal.hide();
+        }
+    });
+
     // Event Delegation for Project Clicks
     projectsGrid.addEventListener('click', (e) => {
         if (e.target.classList.contains('project-trigger')) {
